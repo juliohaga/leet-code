@@ -9,4 +9,4 @@ My solutions to LeetCode problems, one folder per problem.
 - [217. Contains Duplicate](contains_duplicate_217)
 - [242. Valid Anagram](valid_anagram_242)
 - [136. Single Number](single_number_136)
-GI
+- [169. Majority Element](majority_element_169)
