@@ -1,3 +1,5 @@
+package contains_duplicate_217
+
 class Solution {
     fun containsDuplicate(nums: IntArray): Boolean {
         val seen = HashSet<Int>()

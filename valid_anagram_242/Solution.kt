@@ -1,3 +1,7 @@
+package valid_anagram_242
+
+import kotlin.text.iterator
+
 class Solution {
   fun isAnagram(a: String, b: String): Boolean {
 

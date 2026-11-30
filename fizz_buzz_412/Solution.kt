@@ -1,8 +1,4 @@
-fun main() {
-    println(Solution().fizzBuzz(3))
-    println(Solution().fizzBuzz(5))
-    println(Solution().fizzBuzz(15))
-}
+package fizz_buzz_412
 
 class Solution {
     fun fizzBuzz(n: Int): List<String> {
