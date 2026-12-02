@@ -10,3 +10,4 @@ My solutions to LeetCode problems, one folder per problem.
 - [242. Valid Anagram](valid_anagram_242)
 - [136. Single Number](single_number_136)
 - [169. Majority Element](majority_element_169)
+- [383. Ransom Number](ransom_note_383)
