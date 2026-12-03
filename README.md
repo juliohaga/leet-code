@@ -11,3 +11,4 @@ My solutions to LeetCode problems, one folder per problem.
 - [136. Single Number](single_number_136)
 - [169. Majority Element](majority_element_169)
 - [383. Ransom Number](ransom_note_383)
+- [121. Best Time to Buy and Sell Stock](best_time_to_buy_and_sell_stock_121)
